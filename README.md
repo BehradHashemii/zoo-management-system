@@ -16,5 +16,6 @@ This project was created as an educational exercise to practice building scalabl
 1. Make sure you have **Python** installed.
 2. Clone the repository.
 3. Run the script using:
-   ```bash
+```bash
    python app.py
+```
